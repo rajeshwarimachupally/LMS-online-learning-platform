@@ -1,0 +1,54 @@
+{"courses":[{"id":1,
+"title":"React for Beginners",
+"category":"Web Development",
+"instructor":"John Doe",
+"price":49,
+"thumbnail":"https://img.youtube.com/vi/bMknfKXIFA8/maxresdefault.jpg",
+"video":"https://www.youtube.com/embed/bMknfKXIFA8"
+},
+{
+  "id":2,
+  "title":"JavaScript Mastery",
+  "category":"Web Development",
+  "instructor":"Sarah Lee",
+  "price":39,
+  "thumbnail":"https://img.youtube.com/vi/PkZNo7MFNFg/maxresdefault.jpg",
+  "video":"https://www.youtube.com/embed/PkZNo7MFNFg"
+  },
+  {
+    "id":3,
+    "title":"Python Programming",
+    "category":"Programming Languages",
+    "instructor":"David Kim",
+    "price":45,
+    "thumbnail":"https://img.youtube.com/vi/_uQrJ0TkZlc/maxresdefault.jpg",
+    "video":"https://www.youtube.com/embed/_uQrJ0TkZlc"
+    },
+    {
+      "id":4,
+      "title":"Artificial Intelligence Basics",
+      "category":"AI",
+      "instructor":"Andrew Ng",
+      "price":79,
+      "thumbnail":"https://img.youtube.com/vi/aircAruvnKk/maxresdefault.jpg",
+      "video":"https://www.youtube.com/embed/aircAruvnKk"
+      },
+      {
+        "id":5,"title":"Node.js & Express",
+        "category":"Web Development",
+        "instructor":"Jane Smith",
+        "price":59,
+        "thumbnail":"https://img.youtube.com/vi/Oe421EPjeBE/maxresdefault.jpg",
+        "video":"https://www.youtube.com/embed/Oe421EPjeBE"
+        },
+        {
+          "id":6,
+          "title":"Machine Learning Fundamentals",
+          "category":"AI",
+          "instructor":"Emily Chen",
+          "price":89,
+          "thumbnail":"https://img.youtube.com/vi/7eh4d6sabA0/maxresdefault.jpg",
+          "video":"https://www.youtube.com/embed/7eh4d6sabA0"
+          }],
+          "users":[],
+          "enrollments":[]}
